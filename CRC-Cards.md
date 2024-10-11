@@ -1,4 +1,9 @@
-| Name     | Character |
-| ---      | ---       |
-| Backtick | `         |
-| Pipe     | \|        |
+ ___________________________
+|          User             |
+|---------------------------|
+| Responsibilities | Collaborators  |
+|-----------------|-----------------|
+| - Manage personal details    | Profile |
+| - Receive notifications      | Event   |
+| - Upload profile picture     | Waitlist|
+|_____________________________|
