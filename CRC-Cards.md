@@ -1,4 +1,4 @@
- | **Class:**   | User                    |
+ | **Class:**    User                    |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Manage personal information           | Entrant  |
