@@ -1,9 +1,8 @@
- ___________________________
-|          User             |
-|---------------------------|
-| Responsibilities | Collaborators  |
-|-----------------|-----------------|
-| - Manage personal details    | Profile |
-| - Receive notifications      | Event   |
-| - Upload profile picture     | Waitlist|
-|_____________________________|
+ | **Class:**   | User                    |
+|--------------|-------------------------|
+| **Responsibilities** | **Collaborators**      |
+| - Manage personal information           | Entrant  |
+| - View event details                    | Organizer  |
+| - Identification by device              | Administrator |
+|                                          | Event  |
+|                                          | Profile  |
