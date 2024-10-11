@@ -1,4 +1,4 @@
- | **Class:**  |  User                    |
+ | **Class: User**  |                      |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Manage personal information           | Entrant  |
@@ -7,22 +7,22 @@
 |                                          | Event  |
 |                                          | Profile  |
 
-| **Class:**   | Entrant                 |
+| **Class: Entrant**   |                  |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Accept/decline/leave events           | Event   |
-|                                          | Waitlist/Pool   |
+|                                          | Waitlist  |
 
-| **Class:**   | Organizer               |
+| **Class: Organizer**   |              |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Create/delete events                  | Event    |
 | - Manage waiting lists                  | Facility   |
 | - Manage event details                  | Entrant   |
-| - Send notifications to entrants        | Waitlist/Pool |
+| - Send notifications to entrants        | Waitlist |
 | - View entrants and their locations     |           |
 
-| **Class:**   | Administrator           |
+| **Class: Administrator**   |         |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Remove events/details                 | Event    |
@@ -31,16 +31,16 @@
 |                                          | Entrant  |
 |                                          | Organizer  |
 
-| **Class:**   | Event                   |
+| **Class: Event**   |                  |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Store event details                   | Facility   |
 | - Generate a QR code                    | Organizer  |
 |                                          | Entrant   |
 |                                          | Administrator  |
-|                                          | Waitlist/Pool   |
+|                                          | Waitlist  |
 
-| **Class:**   | Waitlist/Pool           |
+| **Class: Waitlist**   |           |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Add/remove entrants                   | Entrant   |
@@ -48,27 +48,27 @@
 | - Notify entrants upon draw             | Organizer |
 | - Manage entrant details                |           |
 
-| **Class:**   | Profile                 |
+| **Class: Profile**   |                 |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Store user personal information       | User      |
 | - Let users update profile              |           |
 
-| **Class:**   | Facility                |
+| **Class: Facility**   |               |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Store facility details (location, name, events)| Event      |
 |                                          | Organizer  |
 |                                          | Administrator |
 
-| **Class:**   | Notification System     |
+| **Class: Notification System**   |     |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Manage and send notifications         | Entrant  |
 |                                          | Organizer  |
 |                                          | Administrator  |
 
-| **Class:**   | Security and Error Handling |
+| **Class: Security and Error Handling**   | |
 |--------------|-----------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Handle security tasks                   | User     |
