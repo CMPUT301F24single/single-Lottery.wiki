@@ -12,4 +12,6 @@
 2) need to associate each story in the product backlog with every display mockup
 3) crc cards could be more descriptive, or could use more crc cards
 
+TA also shared a similar project that was completed in previous academic years for reference on how to plan the rest of the project properly.
+
 -We are to start working on the stories with the highest risk/difficulty soon. 
