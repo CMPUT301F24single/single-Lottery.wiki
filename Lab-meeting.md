@@ -4,3 +4,12 @@
 -For user stories, we need to add labels on them. The labels should show risk level and story points, so that we don't need to open each to see details.   
    
 -And we can start coding, before part3 due, should finish half functions. That's everything in Thursday Lab
+
+2024/10/24
+
+-TA discussed that three main things need to be done to fully complete part 2:
+1) for each story in the project backlog, a description should be added for each story, requiring what is needed in order to complete the story and what components the story provides in the app
+2) need to associate each story in the product backlog with every display mockup
+3) crc cards could be more descriptive, or could use more crc cards
+
+-We are to start working on the stories with the highest risk/difficulty soon. 
