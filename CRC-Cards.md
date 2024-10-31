@@ -76,3 +76,68 @@
 | - Respond to issues                       | Administrator  |
 |                                           | Organizer  |
 |                                           | Entrant  |
+
+| **Class: Notification**  |                      |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**     |
+| - Contain the notification message that is to be sent | Notification System |
+|                          | Event                |
+
+---
+
+| **Class: MainActivity**  |                      |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**     |
+| - Handle main user interface and navigation within app | Entrant         |
+|                          | Organizer            |
+|                          | Administrator        |
+|                          | Event                |
+
+---
+
+| **Class: QRCode**       |                      |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**     |
+| - Generate a QR code that leads to event page | Event         |
+|                          | Organizer            |
+|                          | Entrant              |
+
+---
+
+| **Class: QRCodeScanner** |                      |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**     |
+| - Allow entrant to scan QR and redirect them to event details page | QRCode         |
+|                          | Entrant              |
+|                          | Event                |
+
+---
+
+| **Class: Database**      |                      |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**     |
+| - Store all data in Firebase that must be saved such as waiting lists, profiles, events, images, etc. | User       |
+|                          | Event                |
+|                          | Profile              |
+|                          | Waitlist/Pool        |
+|                          | Facility             |
+|                          | QRCode               |
+|                          | Image                |
+
+---
+
+| **Class: ImageList**     |                      |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**     |
+| - Manage upload and storage of images | Event        |
+|                          | Profile              |
+|                          | Administrator        |
+
+---
+
+| **Class: Map**           |                      |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**     |
+| - Allow the geolocation functionality for events | Event          |
+|                          | Organizer            |
+|                          | User                 |
