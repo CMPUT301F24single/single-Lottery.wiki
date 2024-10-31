@@ -83,7 +83,6 @@
 | - Contain the notification message that is to be sent | Notification System |
 |                          | Event                |
 
----
 
 | **Class: MainActivity**  |                      |
 |--------------------------|----------------------|
@@ -93,7 +92,7 @@
 |                          | Administrator        |
 |                          | Event                |
 
----
+
 
 | **Class: QRCode**       |                      |
 |--------------------------|----------------------|
@@ -102,7 +101,7 @@
 |                          | Organizer            |
 |                          | Entrant              |
 
----
+
 
 | **Class: QRCodeScanner** |                      |
 |--------------------------|----------------------|
@@ -111,7 +110,7 @@
 |                          | Entrant              |
 |                          | Event                |
 
----
+
 
 | **Class: Database**      |                      |
 |--------------------------|----------------------|
@@ -124,7 +123,7 @@
 |                          | QRCode               |
 |                          | Image                |
 
----
+
 
 | **Class: ImageList**     |                      |
 |--------------------------|----------------------|
@@ -133,7 +132,7 @@
 |                          | Profile              |
 |                          | Administrator        |
 
----
+
 
 | **Class: Map**           |                      |
 |--------------------------|----------------------|
