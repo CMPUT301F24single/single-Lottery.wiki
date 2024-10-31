@@ -15,3 +15,9 @@
 TA also shared a similar project that was completed in previous academic years for reference on how to plan the rest of the project properly.
 
 -We are to start working on the stories with the highest risk/difficulty soon. 
+
+2024/10/31
+
+Discussed current finished functionalities in the app. Planning on working on google maps functionality soon. Discussed with TA potential implementation issues, such as: how to send notifications, how to assign one of: {user, organizer, admin} to a device, how to remove users from firestone database as an admin (many of these details are to be clarified soon).
+
+Starting unit tests on user/organizer profile. Aim to have half of the deliverables ready by CP3.
