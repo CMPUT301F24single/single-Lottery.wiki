@@ -1,1 +1,1 @@
-[fixed.pdf](https://github.com/user-attachments/files/17584552/fixed.pdf)
+![](https://i.imgur.com/pklLN0N.png)
