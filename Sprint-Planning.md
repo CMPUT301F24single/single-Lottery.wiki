@@ -1,6 +1,6 @@
 | **Name**   |         **Duties**         |
 |--------------|-------------------------|
-| **Jingyao Gu** | **Collaborators**      |
+| **Jingyao Gu** | Attendee Event page, Attendee Profile Image, Firebase setup, Test cases|
 | **Haorui Gao** | Facility   |
 | **Aaron Kim**| Organizer  |
 | **Gabriel Bautista**| Entrant   |
