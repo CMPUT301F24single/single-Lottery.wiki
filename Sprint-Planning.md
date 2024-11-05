@@ -1,8 +1,8 @@
 | **Name**   |         **Duties**         |
 |--------------|-------------------------|
-| **Responsibilities** | **Collaborators**      |
-| - Store event details                   | Facility   |
-| - Generate a QR code                    | Organizer  |
-|                                          | Entrant   |
-|                                          | Administrator  |
-|                                          | Waitlist  |
+| **Jingyao Gu** | **Collaborators**      |
+| **Haorui Gao** | Facility   |
+| **Aaron Kim**| Organizer  |
+| **Gabriel Bautista**| Entrant   |
+| **Zhihao Qian**| Administrator  |
+| **Michael Yang**| Waitlist  |
