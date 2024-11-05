@@ -1,4 +1,4 @@
-| **Class: Event**   |                  |
+| **Name**   |         **Duties**         |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - Store event details                   | Facility   |
