@@ -1,8 +1,8 @@
 | **Name**   |         **Duties**         |
 |--------------|-------------------------|
-| **Jingyao Gu** | Attendee Event page, Attendee Profile Image, Firebase setup, Test cases|
-| **Haorui Gao** | Facility   |
-| **Aaron Kim**| Organizer  |
-| **Gabriel Bautista**| Entrant   |
-| **Zhihao Qian**| Administrator  |
-| **Michael Yang**| Waitlist  |
+| **Jingyao Gu** | Organizer Event page, Entrant Event Page, Firebase|
+| **Haorui Gao** | Entrant Profile page, Organizer Profile page, Firebase setup, QR code generate, Google Map setup|
+| **Aaron Kim**| UI Test & fix bugs |
+| **Gabriel Bautista**| Update app ui, fix problems found in lab meeting |
+| **Zhihao Qian**| Javadoc  |
+| **Michael Yang**| UML diagram  |
