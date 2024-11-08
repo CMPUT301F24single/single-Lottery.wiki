@@ -4,12 +4,15 @@ Part 3
 WEEK 7 (Oct 13-19) 
 |**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
 |---|---|---|---|
-| **Jingyao Gu** | User stories ranked by difficulty and risk level | Create model classes for codebase | |
-| **Haorui Gao** | Started app development with fragment (view) classes, user stories addressed | Navigation functionality within app, work on user stories pertaining to QR scanning and storing user details| upload current codebase to group github|
-| **Aaron Kim**| User stories ranked by difficulty and risk level | test| test|
-| **Gabriel Bautista**| test | test| test|
-| **Zhihao Qian**| test | test| test|
-| **Michael Yang**| test | test| test|
+| **Jingyao Gu** | User stories ranked by difficulty and risk level, assign tasks | Create model classes in codebase | |
+| **Haorui Gao** | Create codebase with view classes (fragment) | Develop navigation + user storage (firestore), label user stories on github | upload current codebase to group github|
+| **Aaron Kim**| User stories ranked by difficulty and risk level | | wasn't able to attend meeting (sick) |
+| **Gabriel Bautista**| Completed basic outline of CRC cards | adapt CRC cards to code | |
+| **Zhihao Qian**| Completed basic outline of CRC cards| adapt CRC cards to code | |
+| **Michael Yang**| UI Mockups for figma uploaded | update figma as required| wasn't able to attend meeting (sick) |
+
+WEEK 8 (Oct 20-26)
+
 
 
 
