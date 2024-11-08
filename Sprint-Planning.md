@@ -40,4 +40,5 @@ WEEK 10 (Nov 3-9)
 | **Gabriel Bautista**| App design | adapt CRC cards to new codebase | |
 | **Zhihao Qian**|Javadocs + cleaning code comments | Few javadocs left for user classes | |
 | **Michael Yang**| UML documentation | CRC cards to new codebase | |
+
 All group members are likely to contribute to codebase after reading week (all user stories have to be complete for part 4)
