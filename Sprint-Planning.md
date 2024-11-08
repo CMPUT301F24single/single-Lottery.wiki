@@ -4,21 +4,40 @@ Part 3
 WEEK 7 (Oct 13-19) 
 |**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
 |---|---|---|---|
-| **Jingyao Gu** | User stories ranked by difficulty and risk level, assign tasks | Create model classes in codebase | |
-| **Haorui Gao** | Create codebase with view classes (fragment) | Develop navigation + user storage (firestore), label user stories on github | upload current codebase to group github|
-| **Aaron Kim**| User stories ranked by difficulty and risk level | address new user stories + user stories that were edited| wasn't able to attend meeting (sick) |
-| **Gabriel Bautista**| Completed basic outline of CRC cards | adapt CRC cards to code | |
-| **Zhihao Qian**| Completed basic outline of CRC cards| adapt CRC cards to code | |
-| **Michael Yang**| UI Mockups for figma uploaded | update figma as required| wasn't able to attend meeting (sick) |
+| **Jingyao Gu** | User stories ranked by difficulty and risk level, assign tasks | Create model classes for organizer in codebase | |
+| **Haorui Gao** | Create codebase with fragment and classes for user| Develop navigation + user storage (firestore), label user stories on github | upload current codebase to group github|
+| **Aaron Kim**| User stories ranked by difficulty and risk level | address edited user stories | wasn't able to attend meeting (sick) |
+| **Gabriel Bautista**| CRC cards | adapt CRC cards to code | |
+| **Zhihao Qian**| CRC cards| adapt CRC cards to code | |
+| **Michael Yang**| Figma UI mockups| update figma as required| wasn't able to attend meeting (sick) |
 
 WEEK 8 (Oct 20-26)
+|**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
+|---|---|---|---|
+| **Jingyao Gu** | Homepage and creation of events | Make events joinable by users, waitlist functionality | |
+| **Haorui Gao** | Firestore database setup in app (QR hash data, user and event data storage) | user profile personalization | |
+| **Aaron Kim**| New and edited user stories considered | fix previous deliverables (assign user stories to ui mockups) | |
+| **Gabriel Bautista**|  | fix previous deliverables (description for user stories, CRC cards) | |
+| **Zhihao Qian**| |  | |
+| **Michael Yang**| UI Mockups for figma uploaded | | wasn't able to attend meeting (sick) |
 
+WEEK 9 (Oct 27-Nov 2)
+|**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
+|---|---|---|---|
+| **Jingyao Gu** | Event create for organizer | Make events joinable for users, view event waitlist and signup list  |  |
+| **Haorui Gao** | HWID, profile personalization | Organizer profile fragment | |
+| **Aaron Kim**| fixed previous deliverables | start unit testing and ui testing | fix app bugs during tests as required |
+| **Gabriel Bautista**| fixed previous deliverables | make app design look nicer | review codebase to work on user stories soon |
+| **Zhihao Qian**| Begin javadocs on completed classes | Have all javadocs complete for part 3 deliverables | |
+| **Michael Yang**| Begin UML documentation | finish UML and adapt CRC cards | |
 
-
-
-| **Jingyao Gu** | Organizer Event page, Entrant Event Page, Event create/sign up, Waitlist, Signup list| test|
-| **Haorui Gao** | Entrant Profile page, Organizer Profile page, Firebase setup, QR code generate, Google Map setup| test|
-| **Aaron Kim**| UI Test & fix bugs | test|
-| **Gabriel Bautista**| Update app ui, fix problems found in lab meeting | test|
-| **Zhihao Qian**| Javadoc  | test|
-| **Michael Yang**| UML diagram  | test|
+WEEK 10 (Nov 3-9)
+|**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
+|---|---|---|---|
+| **Jingyao Gu** | Event functionality fully completed |  | wasn't able to attend meeting (out of town) |
+| **Haorui Gao** | UID for images in firestore database, organizer profile, google maps API setup| test QR functionality after reading week (hopefully we will have an android device by then) | |
+| **Aaron Kim**| UI tests (create event, navigation, profile details), small bug fix for user profile | update UI tests for additional functions, unit tests for model classes (in particular, the User class) | maintain documentation moving forward |
+| **Gabriel Bautista**| App design | adapt CRC cards to new codebase | |
+| **Zhihao Qian**|Javadocs + cleaning code comments | Few javadocs left for user classes | |
+| **Michael Yang**| UML documentation | CRC cards to new codebase | |
+All group members are likely to contribute to codebase after reading week (all user stories have to be complete for part 4)
