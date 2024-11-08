@@ -36,7 +36,7 @@ WEEK 10 (Nov 3-9)
 |---|---|---|---|
 | **Jingyao Gu** | Event functionality fully completed |  | wasn't able to attend meeting (out of town) |
 | **Haorui Gao** | UID for images in firestore database, organizer profile, google maps API setup| test QR functionality after reading week (hopefully we will have an android device by then) | |
-| **Aaron Kim**| UI tests (create event, navigation, profile details), small bug fix for user profile | update UI tests for additional functions, unit tests for model classes (in particular, the User class) | maintain documentation moving forward |
+| **Aaron Kim**| UI tests, small bug fix| update UI tests for additional functions, unit tests for model classes| maintain documentation moving forward |
 | **Gabriel Bautista**| App design | adapt CRC cards to new codebase | |
 | **Zhihao Qian**|Javadocs + cleaning code comments | Few javadocs left for user classes | |
 | **Michael Yang**| UML documentation | upload and finalize UML | |
