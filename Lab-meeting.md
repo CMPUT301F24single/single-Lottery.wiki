@@ -21,3 +21,7 @@ TA also shared a similar project that was completed in previous academic years f
 Discussed current finished functionalities in the app. Planning on working on google maps functionality soon. Discussed with TA potential implementation issues, such as: how to send notifications, how to assign one of: {user, organizer, admin} to a device, how to remove users from firestone database as an admin (many of these details are to be clarified soon).
 
 Starting unit tests on user/organizer profile. Aim to have half of the deliverables ready by CP3.
+
+2024/11/07
+
+Meeting regarding deliverables for project part 3 (halfway checkpoint); showcased the current app with 22 out of 43 user stories completed to the TA. TA recommended that planning documentation (spring planning) should be more well maintained, and mentioned that CRC cards and mockups are subject to change during app development. TA also mentioned that app quality, such as UI design, should be considered further. All main points highlighted in the halfway checkpoint rubric were addressed.
