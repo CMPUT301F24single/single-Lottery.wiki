@@ -9,5 +9,6 @@ Part 3
 | **Zhihao Qian**| Javadoc  |
 | **Michael Yang**| UML diagram  |
 
-WEEK 7 (Oct 13-19) <\br>
-|**Name**|
+WEEK 7 (Oct 13-19) 
+|**Name**|**Tasks Planned**|**Additional Comments**|
+|---|---|---|
