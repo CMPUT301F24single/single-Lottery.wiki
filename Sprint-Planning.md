@@ -6,7 +6,7 @@ WEEK 7 (Oct 13-19)
 |---|---|---|---|
 | **Jingyao Gu** | User stories ranked by difficulty and risk level, assign tasks | Create model classes in codebase | |
 | **Haorui Gao** | Create codebase with view classes (fragment) | Develop navigation + user storage (firestore), label user stories on github | upload current codebase to group github|
-| **Aaron Kim**| User stories ranked by difficulty and risk level | | wasn't able to attend meeting (sick) |
+| **Aaron Kim**| User stories ranked by difficulty and risk level | address new user stories + user stories that were edited| wasn't able to attend meeting (sick) |
 | **Gabriel Bautista**| Completed basic outline of CRC cards | adapt CRC cards to code | |
 | **Zhihao Qian**| Completed basic outline of CRC cards| adapt CRC cards to code | |
 | **Michael Yang**| UI Mockups for figma uploaded | update figma as required| wasn't able to attend meeting (sick) |
