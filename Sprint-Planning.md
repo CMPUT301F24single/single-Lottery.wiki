@@ -24,8 +24,8 @@ WEEK 8 (Oct 20-26)
 WEEK 9 (Oct 27-Nov 2)
 |**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
 |---|---|---|---|
-| **Jingyao Gu** | Event create for organizer | Make events joinable for users, view event waitlist and signup list  |  |
-| **Haorui Gao** | HWID, profile personalization | Organizer profile fragment | |
+| **Jingyao Gu** | Event create for organizer | Make events joinable for users, view event waitlist and signup list  | adapt CRC cards to code  |
+| **Haorui Gao** | HWID, profile personalization | Organizer profile fragment | adapt CRC cards to code|
 | **Aaron Kim**| fixed previous deliverables | start unit testing and ui testing | fix app bugs during tests as required |
 | **Gabriel Bautista**| fixed previous deliverables | make app design look nicer | review codebase to work on user stories soon |
 | **Zhihao Qian**| Begin javadocs on completed classes | Have all javadocs complete for part 3 deliverables | |
