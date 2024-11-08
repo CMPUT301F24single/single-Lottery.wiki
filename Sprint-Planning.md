@@ -17,9 +17,9 @@ WEEK 8 (Oct 20-26)
 | **Jingyao Gu** | Homepage and creation of events | Make events joinable by users, waitlist functionality | |
 | **Haorui Gao** | Firestore database setup in app (QR hash data, user and event data storage) | user profile personalization | |
 | **Aaron Kim**| New and edited user stories considered | fix previous deliverables (assign user stories to ui mockups) | |
-| **Gabriel Bautista**|  | fix previous deliverables (description for user stories, CRC cards) | |
-| **Zhihao Qian**| |  | |
-| **Michael Yang**| UI Mockups for figma uploaded | | wasn't able to attend meeting (sick) |
+| **Gabriel Bautista**| CRC cards | fix previous deliverables (description for user stories, CRC cards) | |
+| **Zhihao Qian**| CRC cards| javadocs | |
+| **Michael Yang**| UI Mockups for figma uploaded | UML docs | wasn't able to attend meeting (sick) |
 
 WEEK 9 (Oct 27-Nov 2)
 |**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
@@ -39,6 +39,6 @@ WEEK 10 (Nov 3-9)
 | **Aaron Kim**| UI tests (create event, navigation, profile details), small bug fix for user profile | update UI tests for additional functions, unit tests for model classes (in particular, the User class) | maintain documentation moving forward |
 | **Gabriel Bautista**| App design | adapt CRC cards to new codebase | |
 | **Zhihao Qian**|Javadocs + cleaning code comments | Few javadocs left for user classes | |
-| **Michael Yang**| UML documentation | CRC cards to new codebase | |
+| **Michael Yang**| UML documentation | upload and finalize UML | |
 
 All group members are likely to contribute to codebase after reading week (all user stories have to be complete for part 4)
