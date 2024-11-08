@@ -4,9 +4,9 @@ Part 3
 WEEK 7 (Oct 13-19) 
 |**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
 |---|---|---|---|
-| **Jingyao Gu** | test| test| test|
-| **Haorui Gao** | test| test| test|
-| **Aaron Kim**| test | test| test|
+| **Jingyao Gu** | User stories ranked by difficulty and risk level | Create model classes for codebase | |
+| **Haorui Gao** | Started app development with fragment (view) classes, user stories addressed | Navigation functionality within app, work on user stories pertaining to QR scanning and storing user details| upload current codebase to group github|
+| **Aaron Kim**| User stories ranked by difficulty and risk level | test| test|
 | **Gabriel Bautista**| test | test| test|
 | **Zhihao Qian**| test | test| test|
 | **Michael Yang**| test | test| test|
