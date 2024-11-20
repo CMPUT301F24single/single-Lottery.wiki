@@ -4,7 +4,7 @@
 |---------------------------|----------------------|
 | **Responsibilities**      | **Collaborators**   |
 | - To be completed.        | - To be determined. |
-| - Initialize and manage the admin homepage layout. | - |
+| - Initialize and manage the admin homepage layout. |  |
 
 | **Class: OrganizerActivity**  |                      |
 |-------------------------------|----------------------|
@@ -88,8 +88,7 @@
 | **Responsibilities**        | **Collaborators**     |
 | - generate QR code              |                      |
 | - hash and store data in firestore    |                      |
-|                              |                      |
-|                              |                      |
+
 
 
 
