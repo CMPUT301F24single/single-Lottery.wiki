@@ -154,8 +154,8 @@
 | **Class: UserEventViewHolder**  |                      |
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
-| - hold views for event items | |
-| - initialize views for event | |
+| - hold views for event items | UserEventAdapter |
+| - initialize views for event | EventModel |
 
 
 
@@ -170,7 +170,7 @@
 |--------------|-------------------------|
 | **Responsibilities** | **Collaborators**      |
 | - display event details | EventModel |
-| - handle and validate registration logic  |  |
+| - handle and validate registration logic  | UserEventAdapter |
 
 | **Class: ProfileFragment** |                                        |
 |----------------------------|----------------------------------------|
@@ -183,7 +183,9 @@
 | **Class: ProfileViewModel**  |                                        |
 |------------------------------|----------------------------------------|
 | **Responsibilities**          | **Collaborators**                      |
-| - manage ui related data for profile view|  |
+| - manage ui related data for profile view| User |
+| | ProfileFragment |
+                                
                                 
 
 
@@ -196,7 +198,7 @@
 | **Class: UserActivity** | |
 |-------------------------|---------------------------|
 | **Responsibilities** | **Collaborators** |
-| - initialize main activity layout | |
+| - initialize main activity layout | User |
 | - handle navigation between fragments| |
 
 
@@ -204,7 +206,7 @@
 | **Class: EventModel** | |
 |-----------------------|----------------------------|
 | **Responsibilities** | **Collaborators** |
-| - store and manage event related data  | |
+| - store and manage event related data  | UserEventAdapter|
 
 
 | **Class: MainActivity** | |
@@ -217,7 +219,7 @@
 | **Class: MapsActivity**   |  |
 |---------------------------|----------------------------|
 | **Responsibilities**       | **Collaborators**          |
-| - Initialize and display map. | |
+| - Initialize and display map. | EventModel |
 | - Add markers on map.         | |
 
 
