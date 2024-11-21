@@ -3,8 +3,8 @@
 | **Class: AdminActivity**  |                      |
 |---------------------------|----------------------|
 | **Responsibilities**      | **Collaborators**   |
-| - To be completed.        | - To be determined. |
-| - Initialize and manage the admin homepage layout. |  |
+| - handle main functions of admin        | - To be determined. |
+| - manage navigability between admin pages |  |
 
 | **Class: OrganizerActivity**  |                      |
 |-------------------------------|----------------------|
@@ -12,6 +12,8 @@
 | - Manage organizer navigation. | OrganizerHomeFragment |
 | - Launch event creation screen. | OrganizerEventCreateActivity |
 | - Display profile page.         | OrganizerProfilePageFragment |
+|                               | OrganizerEventAdapter |
+
 
 | **Class: OrganizerEventAdapter**  |                      |
 |-----------------------------------|----------------------|
@@ -61,11 +63,12 @@
 |--------------------------------------------|---------------------|
 | **Responsibilities**                       | **Collaborators**   |
 | - Load and display event data              | EventModel          |
-| - View and manage waiting list             |                     |
-| - View selected and non-selected users     |                     |
+| - View and manage waiting list             | MapsActivity              |
+| - View selected and non-selected users     | QRCodeActivity                    |
 | - View accepted users                      |                     |
-| - Navigate to MapsActivity                 |                     |
-| - Navigate to QRCodeActivity               |                     |
+| - Navigate to MapsActivity                 |     |
+| - Navigate to QRCodeActivity               |   |
+
 
 | **Class: OrganizerProfile**               |                     |
 |--------------------------------------------|---------------------|
@@ -86,7 +89,7 @@
 | **Class: QRCodeActivity**  |                      |
 |----------------------------|----------------------|
 | **Responsibilities**        | **Collaborators**     |
-| - generate QR code              |                      |
+| - generate QR code              |  OrganizerHomeViewEventActivity                    |
 | - hash and store data in firestore    |                      |
 
 
@@ -95,24 +98,28 @@
 | **Class: Camera2Helper**  |                      |
 |---------------------------|----------------------|
 | **Responsibilities**       | **Collaborators**     |
-|  - handle camera functionality like open/close                          |     Camera2Preview                 |
+|  - handle camera functionality/intialization                          |     Camera2Preview                 |
 
 | **Class: Camera2Preview** |                      |
 |---------------------------|----------------------|
 | **Responsibilities**       | **Collaborators**     |
-|   - handle camera operations                         |    Camera2Helper                  |
+| - Render the preview      | Camera2Helper        |
+|                           | CameraFragment       |
+
 
 
 | **Class: CameraFragment** |                      |
 |---------------------------|----------------------|
-| **Responsibilities**       | **Collaborators**     |
-|   - UI for camera fragment                         |                      |
+| **Responsibilities**      | **Collaborators**     |
+| - UI for camera fragment  | Camera2Preview         |
+
+
 
 | **Class: QRScannerActivity** | |
 |------------------------------|-----------------------------|
 | **Responsibilities**         | **Collaborators**           |
 | -  open camera and display                            | Camera2Helper            |
-| -  handle QR code scanning                            |       |
+| -  handle QR code scanning                            |  Camera2Preview       |
 | -  handle camera permissions and initializatoin                           |          |
 
 
@@ -127,7 +134,7 @@
 | **Class: EventsViewModel**      |                             |
 |---------------------------------|-----------------------------|
 | **Responsibilities**            | **Collaborators**           |
-| - Manage event-related data     |                             |
+| - Manage event-related data     |          UserEventAdapter                   |
 
 | **Class: UserEventAdapter**  |                      |
 |------------------------------|----------------------|
@@ -139,7 +146,7 @@
 | **Class: UserEventDetailActivity**  |                      |
 |------------------------------|----------------------|
 | **Responsibilities**          | **Collaborators**     |
-| -  display or update event details                       |         |
+| -  display or update event details                       | EventViewModel        |
 | -  accept/decline invitation                           |          |
 | -  view user status                            | |
 
@@ -176,7 +183,7 @@
 |----------------------------|----------------------------------------|
 | **Responsibilities**        | **Collaborators**                      |
 | - display user profile info | User |
-| - let user to edit profile info | |
+| - let user to edit profile info | ProfileViewModel |
 | - handle and validate user input | |
 
 
@@ -193,6 +200,7 @@
 |-----------------|---------------------------|
 | **Responsibilities** | **Collaborators** |
 | - store user personal details  | ProfileFragment |
+| | UserActivity|
 
 
 | **Class: UserActivity** | |
