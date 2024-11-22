@@ -25,3 +25,11 @@ Starting unit tests on user/organizer profile. Aim to have half of the deliverab
 2024/11/07
 
 Meeting regarding deliverables for project part 3 (halfway checkpoint); showcased the current app with 22 out of 43 user stories completed to the TA. TA recommended that planning documentation (spring planning) should be more well maintained, and mentioned that CRC cards and mockups are subject to change during app development. TA also mentioned that app quality, such as UI design, should be considered further. All main points highlighted in the halfway checkpoint rubric were addressed.
+
+2024/11/21
+project part 3 demo happened online. We discussed and attempted to clarify important functionalities.
+
+Key Takeaways:
+- ALL users should be able to create an event. A fix can be having a back button to the FIRST page, but we need to figure out profiles/facilities (will know in 2 days) 
+- we may need to include way more tests? 
+- we should have more comments within the code, especially for things involving app logic
