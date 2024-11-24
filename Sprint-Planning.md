@@ -46,7 +46,7 @@ All group members are likely to contribute to codebase after reading week (all u
 WEEK 12 (Nov 17-23) (week after reading week, all "completed tasks" involved having deliverables ready)
 |**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
 |---|---|---|---|
-| **Jingyao Gu** |  | admin page |  |
+| **Jingyao Gu** |- | admin page |  |
 | **Haorui Gao** | map functionality | qr code scanner  | |
 | **Aaron Kim**| -| work on notifications | didn't attend this weeks meeting|
 | **Gabriel Bautista**| - | work on notifications| |
