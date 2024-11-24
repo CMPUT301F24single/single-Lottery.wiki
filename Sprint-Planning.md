@@ -42,3 +42,13 @@ WEEK 10 (Nov 3-9)
 | **Michael Yang**| UML documentation | upload and finalize UML | |
 
 All group members are likely to contribute to codebase after reading week (all user stories have to be complete for part 4)
+
+WEEK 12 (Nov 17-23) (week after reading week, all "completed tasks" involved having deliverables ready)
+|**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
+|---|---|---|---|
+| **Jingyao Gu** |  | admin page |  |
+| **Haorui Gao** | map functionality | qr code scanner  | |
+| **Aaron Kim**| -| work on notifications | didn't attend this weeks meeting|
+| **Gabriel Bautista**| - | work on notifications| |
+| **Zhihao Qian**|- |  | |
+| **Michael Yang**| -| | |
