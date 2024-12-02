@@ -34,3 +34,7 @@ Key Takeaways:
 - ALL users should be able to create an event. A fix can be having a back button to the FIRST page, but we need to figure out profiles/facilities (will know in 2 days) 
 - we may need to include way more tests? 
 - we should have more comments within the code, especially for things involving app logic
+
+2024/11/28 
+
+Clarified some user stories especially regarding facility 
