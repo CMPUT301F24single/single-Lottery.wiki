@@ -226,23 +226,6 @@
 |                          | - UserEventViewHolder |
 |                          | - UserEventDetailActivity |
 
-| **Class: Camera2Helper**  |                      |
-|---------------------------|----------------------|
-| **Responsibilities**       | **Collaborators**     |
-|  - handle camera functionality/intialization                          |     Camera2Preview                 |
-
-| **Class: Camera2Preview** |                      |
-|---------------------------|----------------------|
-| **Responsibilities**       | **Collaborators**     |
-| - Render the preview      | Camera2Helper        |
-|                           | CameraFragment       |
-
-
-
-| **Class: CameraFragment** |                      |
-|---------------------------|----------------------|
-| **Responsibilities**      | **Collaborators**     |
-| - UI for camera fragment  | Camera2Preview         |
 
 | **Class: EventsFragment**      |                             |
 |---------------------------------|-----------------------------|
