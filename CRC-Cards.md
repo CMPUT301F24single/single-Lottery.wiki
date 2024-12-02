@@ -1,10 +1,112 @@
 
 
-| **Class: AdminActivity**  |                      |
-|---------------------------|----------------------|
-| **Responsibilities**      | **Collaborators**   |
-| - handle main functions of admin        | - To be determined. |
-| - manage navigability between admin pages |  |
+| **Class: AdminActivity** |                    |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**   |
+| - handle main functions of admin        | - AdminEventFragment |
+| - Manage bottom navigation | - AdminOrganizerFragment |
+| - Handle navigation between admin pages | - AdminUserFragment |
+| - Provide return to home functionality | - AdminFacilityFragment |
+|                          | - MainActivity |
+|
+
+| **Class: AdminEventAdapter** |                    |
+|----------------------------|----------------------|
+| **Responsibilities**       | **Collaborators**   |
+| - Bind event data to the UI | - EventModel |
+| - Process event view button clicks | - AdminEventDetailActivity |
+| - Display event information | |
+|
+
+| **Class: AdminEventDetailActivity** |                    |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**   |
+| - Display event details | - EventModel |
+| - Handle event deletion | - FirebaseFirestore |
+| - Manage QR code operations | - FirebaseStorage |
+| - Process back navigation | - Glide     |
+| - Delete event related files |         |
+|
+
+| **Class: AdminEventFragment** |                    |
+|------------------------------|----------------------|
+| **Responsibilities**         | **Collaborators**   |
+| - Display events list | - AdminEventAdapter |
+| - Load event data | - EventModel |
+| - Handle event item clicks | - FirebaseFirestore |
+| - Provide list decoration | |
+|
+
+| **Class: AdminFacilityFragment** |                    |
+|----------------------------------|----------------------|
+| **Responsibilities**             | **Collaborators**   |
+| - Display facility list | - AdminFacilityAdapter |
+| - Manage facility deletion | - FirebaseFirestore |
+| - Load facility data | - EventModel |
+| - Handle facility-event associations | |
+| - Update facility view | |
+
+| **Class: AdminFacilityAdapter** |                    |
+|--------------------------------|----------------------|
+| **Responsibilities**           | **Collaborators**   |
+| - Display facilities and their events | - FirebaseFirestore |
+| - Handle facility deletion | - AdminFacilityFragment |
+| - Manage facility item views | |
+| - Update facility list | |
+
+| **Class: AdminLoginActivity** |                    |
+|------------------------------|----------------------|
+| **Responsibilities**         | **Collaborators**   |
+| - Handle admin authentication | - FirebaseFirestore |
+| - Validate admin credentials | - AdminActivity |
+| - Navigate to admin main screen | - MainActivity |
+| - Manage login form | |
+
+| **Class: AdminOrganizerAdapter** |                    |
+|--------------------------------|----------------------|
+| **Responsibilities**           | **Collaborators**   |
+| - Display organizer list items | - EventModel |
+| - Handle organizer item clicks | - AdminOrganizerDetailActivity |
+| - Bind organizer data to views | |
+
+| **Class: AdminOrganizerDetailActivity** |                    |
+|----------------------------------------|----------------------|
+| **Responsibilities**                    | **Collaborators**   |
+| - Display organizer profile details | - FirebaseFirestore |
+| - Manage avatar and profile deletion | - FirebaseStorage |
+| - Handle profile image operations | - Glide |
+| - Update organizer information | |
+
+| **Class: AdminOrganizerFragment** |                    |
+|----------------------------------|----------------------|
+| **Responsibilities**             | **Collaborators**   |
+| - Display list of organizers | - AdminOrganizerAdapter |
+| - Load organizer data | - EventModel |
+| - Handle organizer selection | - FirebaseFirestore |
+| - Navigate to organizer details | |
+
+| **Class: AdminUserAdapter** |                    |
+|----------------------------|----------------------|
+| **Responsibilities**       | **Collaborators**   |
+| - Display user list items | - EventModel |
+| - Handle user item clicks | - AdminUserDetailActivity |
+| - Bind user data to views | |
+
+| **Class: AdminUserDetailActivity** |                    |
+|------------------------------------|----------------------|
+| **Responsibilities**               | **Collaborators**   |
+| - Display user profile details | - FirebaseFirestore |
+| - Manage user avatar and profile | - FirebaseStorage |
+| - Handle profile deletion | - EventModel |
+| - Process avatar updates | |
+
+| **Class: AdminUserFragment** |                    |
+|-----------------------------|----------------------|
+| **Responsibilities**        | **Collaborators**   |
+| - Display list of users | - AdminUserAdapter |
+| - Load user data | - EventModel |
+| - Handle user selection | - FirebaseFirestore |
+| - Navigate to user details | |
 
 | **Class: OrganizerActivity**  |                      |
 |-------------------------------|----------------------|
@@ -14,6 +116,19 @@
 | - Display profile page.         | OrganizerProfilePageFragment |
 |                               | OrganizerEventAdapter |
 
+| **Class: NotificationActivity** |                    |
+|--------------------------------|----------------------|
+| **Responsibilities**           | **Collaborators**   |
+| - Create notification channels | - Notification |
+| - Send system notifications | - NotificationManager |
+| - Handle notification types | |
+| - Manage notification IDs | |
+
+| **Class: Notification** |                    |
+|------------------------|----------------------|
+| **Responsibilities**   | **Collaborators**   |
+| - Store notification title | - NotificationActivity |
+| - Store notification message | |
 
 | **Class: OrganizerEventAdapter**  |                      |
 |-----------------------------------|----------------------|
@@ -84,16 +199,38 @@
 |   - display organizer personal details  |  OrganizerProfile                              |
 |  - handle data retrieval from firestore                                              |                                |
 
-
-
-| **Class: QRCodeActivity**  |                      |
+| **Class: OrganizerQRCode**  |                      |
 |----------------------------|----------------------|
 | **Responsibilities**        | **Collaborators**     |
-| - generate QR code              |  OrganizerHomeViewEventActivity                    |
-| - hash and store data in firestore    |                      |
+| - Generate and manage QR codes for events | - FirebaseFirestore |
+| - Store QR codes in Firebase Storage | - FirebaseStorage |
+| - Handle QR code regeneration | - OrganizerHomeViewEventActivity |
+| - Display QR codes using Glide | - Glide |
+| - Manage QR code metadata | |                      |
+
+| **Class: QRScannerActivity** |                    |
+|-----------------------------|----------------------|
+| **Responsibilities**        | **Collaborators**   |
+| - open camera and display  | - Camera2Helper |
+| - handle QR code scanning  | - Camera2Preview |
+| - handle camera permissions and initialization | |
+|
 
 
+| **Class: EventsFragment** |                    |
+|--------------------------|----------------------|
+| **Responsibilities**     | **Collaborators**   |
+| - display list of registered events | - EventModel |
+|                         | - UserEventAdapter |
+|
 
+| **Class: UserEventAdapter** |                    |
+|---------------------------|----------------------|
+| **Responsibilities**      | **Collaborators**   |
+| - handle user interaction with events | - EventModel |
+|                          | - UserEventViewHolder |
+|                          | - UserEventDetailActivity |
+|
 
 | **Class: Camera2Helper**  |                      |
 |---------------------------|----------------------|
@@ -113,18 +250,6 @@
 | **Responsibilities**      | **Collaborators**     |
 | - UI for camera fragment  | Camera2Preview         |
 
-
-
-| **Class: QRScannerActivity** | |
-|------------------------------|-----------------------------|
-| **Responsibilities**         | **Collaborators**           |
-| -  open camera and display                            | Camera2Helper            |
-| -  handle QR code scanning                            |  Camera2Preview       |
-| -  handle camera permissions and initializatoin                           |          |
-
-
-
-
 | **Class: EventsFragment**      |                             |
 |---------------------------------|-----------------------------|
 | **Responsibilities**            | **Collaborators**           |
@@ -136,12 +261,6 @@
 | **Responsibilities**            | **Collaborators**           |
 | - Manage event-related data     |          UserEventAdapter                   |
 
-| **Class: UserEventAdapter**  |                      |
-|------------------------------|----------------------|
-| **Responsibilities**          | **Collaborators**     |
-| -  handle user interaction with events                            | EventModel            |
-| -                              | UserEventViewHolder               |
-| -                              | UserEventDetailActivity |
 
 | **Class: UserEventDetailActivity**  |                      |
 |------------------------------|----------------------|
@@ -155,8 +274,6 @@
 | **Responsibilities** | **Collaborators**      |
 | - Display a list of events for user homepage| EventModel |
 | | UserHomeAdapter |
-
-
 
 | **Class: UserEventViewHolder**  |                      |
 |--------------|-------------------------|
@@ -216,19 +333,22 @@
 | **Responsibilities** | **Collaborators** |
 | - store and manage event related data  | UserEventAdapter|
 
+| **Class: LotteryWorker** |                    |
+|-------------------------|----------------------|
+| **Responsibilities**    | **Collaborators**   |
+| - Execute lottery draws | - EventModel |
+| - Update participant status | - FirebaseFirestore |
+| - Send notifications | - NotificationActivity |
+| - Manage lottery timing | |
 
-| **Class: MainActivity** | |
-|-------------------------|----------------------------|
-| **Responsibilities**     | **Collaborators** |
-| - handle app functionality  | UserActivity|
-| - perform lotteries . | OrganizerActivity |
-| - handle notifications | AdminActivity|
-
-| **Class: MapsActivity**   |  |
-|---------------------------|----------------------------|
-| **Responsibilities**       | **Collaborators**          |
-| - Initialize and display map. | EventModel |
-| - Add markers on map.         | |
+| **Class: MapsActivity** |                    |
+|------------------------|----------------------|
+| **Responsibilities**   | **Collaborators**   |
+| - Initialize and display map | - EventModel |
+| - Load location data | - FirebaseFirestore |
+| - Add markers on map | - GoogleMap |
+| - Handle location permissions | |
+|
 
 
 
