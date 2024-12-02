@@ -8,7 +8,6 @@
 | - Handle navigation between admin pages | - AdminUserFragment |
 | - Provide return to home functionality | - AdminFacilityFragment |
 |                          | - MainActivity |
-|
 
 | **Class: AdminEventAdapter** |                    |
 |----------------------------|----------------------|
@@ -16,7 +15,6 @@
 | - Bind event data to the UI | - EventModel |
 | - Process event view button clicks | - AdminEventDetailActivity |
 | - Display event information | |
-|
 
 | **Class: AdminEventDetailActivity** |                    |
 |--------------------------|----------------------|
@@ -26,7 +24,6 @@
 | - Manage QR code operations | - FirebaseStorage |
 | - Process back navigation | - Glide     |
 | - Delete event related files |         |
-|
 
 | **Class: AdminEventFragment** |                    |
 |------------------------------|----------------------|
@@ -35,7 +32,6 @@
 | - Load event data | - EventModel |
 | - Handle event item clicks | - FirebaseFirestore |
 | - Provide list decoration | |
-|
 
 | **Class: AdminFacilityFragment** |                    |
 |----------------------------------|----------------------|
@@ -222,7 +218,6 @@
 | **Responsibilities**     | **Collaborators**   |
 | - display list of registered events | - EventModel |
 |                         | - UserEventAdapter |
-|
 
 | **Class: UserEventAdapter** |                    |
 |---------------------------|----------------------|
@@ -230,7 +225,6 @@
 | - handle user interaction with events | - EventModel |
 |                          | - UserEventViewHolder |
 |                          | - UserEventDetailActivity |
-|
 
 | **Class: Camera2Helper**  |                      |
 |---------------------------|----------------------|
@@ -261,7 +255,6 @@
 | **Responsibilities**            | **Collaborators**           |
 | - Manage event-related data     |          UserEventAdapter                   |
 
-
 | **Class: UserEventDetailActivity**  |                      |
 |------------------------------|----------------------|
 | **Responsibilities**          | **Collaborators**     |
@@ -280,8 +273,6 @@
 | **Responsibilities** | **Collaborators**      |
 | - hold views for event items | UserEventAdapter |
 | - initialize views for event | EventModel |
-
-
 
 | **Class: UserHomeAdapter**  |                      |
 |--------------|-------------------------|
@@ -348,7 +339,6 @@
 | - Load location data | - FirebaseFirestore |
 | - Add markers on map | - GoogleMap |
 | - Handle location permissions | |
-|
 
 
 
