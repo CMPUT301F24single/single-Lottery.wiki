@@ -207,8 +207,8 @@
 | **Class: QRScannerActivity** |                    |
 |-----------------------------|----------------------|
 | **Responsibilities**        | **Collaborators**   |
-| - open camera and display  | - Camera2Helper |
-| - handle QR code scanning  | - Camera2Preview |
+| - open camera and display  |                    |
+| - handle QR code scanning  |                   |
 | - handle camera permissions and initialization | |
 |
 
