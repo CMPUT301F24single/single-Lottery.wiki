@@ -46,9 +46,29 @@ All group members are likely to contribute to codebase after reading week (all u
 WEEK 12 (Nov 17-23) (week after reading week, all "completed tasks" involved having deliverables ready)
 |**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
 |---|---|---|---|
-| **Jingyao Gu** |- | admin page |  |
-| **Haorui Gao** | map functionality | qr code scanner  | |
-| **Aaron Kim**| -| work on notifications | didn't attend this weeks meeting|
+| **Jingyao Gu** |- | admin page and functionalities |  |
+| **Haorui Gao** | location and maps functionality | qr code scanner  | |
+| **Aaron Kim**| -| ui and unit tests | didn't attend this weeks meeting|
 | **Gabriel Bautista**| - | work on notifications| |
-| **Zhihao Qian**|- |  | |
-| **Michael Yang**| -| | |
+| **Zhihao Qian**|- | javadocs | |
+| **Michael Yang**| -| maintain UML given current codebase| |
+
+WEEK 13 (Nov 24-30) 
+|**Name**|**Completed Tasks**|**Tasks To Do**|**Additional Comments**|
+|---|---|---|---|
+| **Jingyao Gu** | admin page | add additional functionalities (e.g. event count) for admin page |  |
+| **Haorui Gao** | qr code scanner | bug fixes on maps page, work on facilities profile for organizer | |
+| **Aaron Kim**| ui test for admin deleting events | fix bugs and crashes in app | didn't attend this weeks meeting |
+| **Gabriel Bautista**| notifications class complete | adapt notifications to current codebase | |
+| **Zhihao Qian**| javadocs | change javadocs as codebase is updated | |
+| **Michael Yang**| updated UML | update UML until development phase ends | |
+
+WEEK 14 (Dec 1-2) (FINAL WEEK, DEMO ON Dec 5)
+|**Name**|**Completed Tasks**|**Additional Comments**|
+|---|---|---|
+| **Jingyao Gu** | admin page complete | - |  
+| **Haorui Gao** | all maps issues (api key, naviation) fixed |  | 
+| **Aaron Kim**| unit tests, crash and bug fixes |  | 
+| **Gabriel Bautista**| notifications implemented | |
+| **Zhihao Qian**| javadocs | | 
+| **Michael Yang**| UML | | 
