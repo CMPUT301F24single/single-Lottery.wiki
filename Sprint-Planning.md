@@ -70,5 +70,5 @@ WEEK 14 (Dec 1-2) (FINAL WEEK, DEMO ON Dec 5)
 | **Haorui Gao** | all maps issues (api key, naviation) fixed |  | 
 | **Aaron Kim**| unit tests, crash and bug fixes |  | 
 | **Gabriel Bautista**| notifications implemented | |
-| **Zhihao Qian**| javadocs | | 
+| **Zhihao Qian**| javadocs and CRC cards | | 
 | **Michael Yang**| UML | | 
