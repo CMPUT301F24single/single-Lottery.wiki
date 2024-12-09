@@ -48,7 +48,7 @@ WEEK 12 (Nov 17-23) (week after reading week, all "completed tasks" involved hav
 |---|---|---|---|
 | **Jingyao Gu** |- | admin page and functionalities |  |
 | **Haorui Gao** | location and maps functionality | qr code scanner  | |
-| **Aaron Kim**| -| ui and unit tests | didn't attend this weeks meeting|
+| **Aaron Kim**| -| ui and unit tests | |
 | **Gabriel Bautista**| - | work on notifications| |
 | **Zhihao Qian**|- | javadocs | |
 | **Michael Yang**| -| maintain UML given current codebase| |
@@ -58,7 +58,7 @@ WEEK 13 (Nov 24-30)
 |---|---|---|---|
 | **Jingyao Gu** | admin page | add additional functionalities (e.g. event count) for admin page |  |
 | **Haorui Gao** | qr code scanner | bug fixes on maps page, work on facilities profile for organizer | |
-| **Aaron Kim**| ui test for admin deleting events | fix bugs and crashes in app | didn't attend this weeks meeting |
+| **Aaron Kim**| ui test for admin deleting events | fix bugs and crashes in app | |
 | **Gabriel Bautista**| notifications class complete | adapt notifications to current codebase | |
 | **Zhihao Qian**| javadocs | change javadocs as codebase is updated | |
 | **Michael Yang**| updated UML | update UML until development phase ends | |
